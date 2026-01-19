@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 10, 10, 20;
+  --background-end-rgb: 20, 20, 40;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.video-container {
+  aspect-ratio: 9 / 16;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.subtitle-text {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.gradient-border {
+  background: linear-gradient(145deg, #667eea, #764ba2, #f093fb);
+  padding: 2px;
+  border-radius: 0.5rem;
+}
+
+.gradient-border > div {
+  background: rgb(var(--background-start-rgb));
+  border-radius: calc(0.5rem - 2px);
+}
